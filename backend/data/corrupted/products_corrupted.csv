@@ -1,0 +1,5 @@
+product_id,product_name,category,unit,launch_date,status
+SKU-101,Valid Item A,Groceries,pack,2026-01-10,active
+,Missing ID Item,Groceries,pack,2026-01-10,active
+SKU-101,Duplicate ID Item,Groceries,pack,2026-01-10,active
+SKU-102,Bad Date Item,Beverages,bottle,not-a-date,active

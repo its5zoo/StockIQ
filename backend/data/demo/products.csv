@@ -1,0 +1,51 @@
+product_id,product_name,category,unit,launch_date,status
+SKU-101,Aashirvaad Whole Wheat Atta 5kg,Groceries,bag,2026-05-20,active
+SKU-102,India Gate Basmati Rice 5kg,Groceries,bag,2026-04-14,active
+SKU-103,Fortune Sunlite Refined Oil 1L,Groceries,pouch,2026-02-03,active
+SKU-104,Tata Sampann Toor Dal 1kg,Groceries,pack,2026-03-17,active
+SKU-105,Tata Salt Iodized 1kg,Groceries,pack,2026-03-17,active
+SKU-106,MDH Garam Masala 100g,Groceries,box,2026-05-11,active
+SKU-107,Amul Pure Ghee 1L,Groceries,tin,2026-06-01,active
+SKU-108,MTR Rava Idli Mix 500g,Groceries,pack,2025-09-14,active
+SKU-109,Saffola Gold Cooking Oil 2L,Groceries,jar,2026-02-05,active
+SKU-110,Organic Jaggery Powder 500g,Groceries,pack,2026-12-04,active
+SKU-111,Ragi Millet Flour 1kg,Groceries,pack,2025-08-21,active
+SKU-112,Classic Besan Gram Flour 1kg,Groceries,pack,2026-05-14,active
+SKU-201,Tata Tea Gold 500g,Beverages,pack,2025-07-31,active
+SKU-202,Nescafe Classic Coffee 90g,Beverages,jar,2025-10-17,active
+SKU-203,Real Mixed Fruit Juice 1L,Beverages,carton,2026-04-13,active
+SKU-204,Paper Boat Aamras 250ml,Beverages,pack,2025-10-05,active
+SKU-205,Bournvita Health Drink 500g,Beverages,jar,2026-06-14,active
+SKU-206,Bisleri Mineral Water 1L (Pack 12),Beverages,case,2026-04-14,active
+SKU-207,Red Bull Energy Drink 250ml,Beverages,can,2025-10-22,active
+SKU-208,Organic Green Tea Bags (25s),Beverages,box,2026-01-31,active
+SKU-209,Cold Brew Concentrate 250ml,Beverages,bottle,2026-12-04,active
+SKU-210,Old Ginger Lemon Fizz 300ml,Beverages,bottle,2026-06-05,discontinued
+SKU-301,Dove Cream Beauty Bar (Pack 4),Personal Care,pack,2026-03-06,active
+SKU-302,Head & Shoulders Shampoo 340ml,Personal Care,bottle,2026-04-10,active
+SKU-303,Colgate Strong Teeth 200g,Personal Care,tube,2025-08-27,active
+SKU-304,Parachute Coconut Hair Oil 300ml,Personal Care,bottle,2026-02-25,active
+SKU-305,Nivea Soft Light Moisturizer 200ml,Personal Care,tub,2026-06-09,active
+SKU-306,Dettol Antiseptic Liquid 550ml,Personal Care,bottle,2025-07-29,active
+SKU-307,Himalaya Neem Face Wash 150ml,Personal Care,tube,2026-01-21,active
+SKU-308,Gillette Mach3 Razor Blades (4s),Personal Care,pack,2025-10-09,active
+SKU-309,Herbal Charcoal Peel Mask 100g,Personal Care,tube,2026-03-07,active
+SKU-310,Sandalwood Talc Legacy 300g,Personal Care,tin,2026-01-18,discontinued
+SKU-401,Surf Excel Easy Wash 1.5kg,Household Products,pack,2026-04-28,active
+SKU-402,Vim Dishwash Gel Lemon 750ml,Household Products,bottle,2026-03-16,active
+SKU-403,Harpic Power Plus Cleaner 1L,Household Products,bottle,2026-01-06,active
+SKU-404,Lizol Floor Cleaner Citrus 975ml,Household Products,bottle,2025-12-24,active
+SKU-405,Good Knight Gold Flash Refill (2s),Household Products,pack,2026-06-12,active
+SKU-406,Scotch-Brite Scrub Pad (Pack 3),Household Products,pack,2026-01-29,active
+SKU-407,Duracell Alkaline AA Batteries (4s),Household Products,pack,2025-08-31,active
+SKU-408,Odonil Room Freshener Block (4s),Household Products,pack,2026-04-18,active
+SKU-409,Bamboo Kitchen Towels (2 Rolls),Household Products,pack,2026-12-04,active
+SKU-410,Camphor Air Diffuser Refill,Household Products,bottle,2026-01-28,active
+SKU-501,boAt Braided USB-C Cable 1.5m,Electronics Accessories,piece,2025-09-08,active
+SKU-502,Portronics 20W Fast Wall Adapter,Electronics Accessories,piece,2025-12-03,active
+SKU-503,SanDisk 64GB USB 3.0 Pendrive,Electronics Accessories,piece,2025-10-04,active
+SKU-504,Logitech B170 Wireless Mouse,Electronics Accessories,piece,2025-08-02,active
+SKU-505,Surge Guard 4-Socket Extension Strip,Electronics Accessories,piece,2026-04-01,active
+SKU-506,Mi 10000mAh Power Bank,Electronics Accessories,piece,2025-08-31,active
+SKU-507,Wired Earphones Type-C,Electronics Accessories,piece,2026-04-10,active
+SKU-508,Magnetic Desk Phone Stand,Electronics Accessories,piece,2025-12-30,active
